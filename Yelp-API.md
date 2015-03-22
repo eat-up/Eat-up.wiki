@@ -1,3 +1,5 @@
+Yelp API: https://www.yelp.com/developers/documentation
+
 We need to feed the Yelp API a location. From there, we can have the Yelp API give us its results.
 
 We need to make sure we can extract the following things:
