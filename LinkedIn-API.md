@@ -9,6 +9,11 @@ We need to make sure we can extract the following things:
 * 1st degree connections
 * 2nd degree connections [Field to look at: distance]
 
+### Important Notes  
+Cannot compile list of 2nd degree connections  
+We could match people based on groups they are in, similar professions, are maybe just distance
+Can we create our own identifier for LinkedIn Users? Maybe based off email addresses?
+
 ### Useful Links:
 Here is the REST API console you can play with to see what response the API call is sending out: https://apigee.com/console/linkedin
 
