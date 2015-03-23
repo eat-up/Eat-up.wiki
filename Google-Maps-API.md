@@ -1,4 +1,6 @@
-# Google Maps API: https://developers.google.com/maps/documentation/android/start#getting_the_google_maps_android_api_v2
+# Guide to Google Maps API
+
+Google Maps API: https://developers.google.com/maps/documentation/android/start#getting_the_google_maps_android_api_v2
 
 We need to make sure we can extract the following things:
 
