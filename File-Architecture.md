@@ -10,8 +10,7 @@
 * Rate
 * Rate Confirmation
 * Profile
-* History
+* History  
 ####Models  
-* Profile
-* 
+* Profile  
 ####Adapters  
