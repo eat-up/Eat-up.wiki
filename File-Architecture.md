@@ -38,3 +38,6 @@
 * ProfileMatchAdapter (How we will populate match info)  
 * HistoryAdapter (For match history)
 * ChatListAdapter
+
+####Miscellaneous 
+* EatUpApplication (where we can call getRestClient())
