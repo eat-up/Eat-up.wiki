@@ -11,6 +11,7 @@ Please add if you think something is left out.
 3) Change all of instances of "lunch" to "Eat Up." i.e Change "Did you enjoy your lunch?" to "Did you enjoy your Eat Up?"
 4) We will be pairing people randomly through our service. We won't be pairing people based on anything yet.
 5) Let's move our description of the app to the login page.
+6) Check for location after receiving "yes for lunch."
 
 ####On Roles  
 This is how we broke up the roles and focus of each person. Please edit the wiki and update it with any information you find useful to implement this.  
