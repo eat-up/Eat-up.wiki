@@ -19,24 +19,26 @@
 
 ####Models  
 * Profile
- * Profile picture
- * Name
- * Industry
- * Settings
-   * Frequency  
-    * Distance to travel  
- * Match History
-   * Paired User
-    * Rating
+ * pictureURL
+ * name
+ * industry
+ * settings
+ * history
 * Message
- * User
- * Body
+ * user
+ * body
+* Settings
+  * frequency  
+   * distance
+* History
+  * pairedUser
+   * rating
 
 ####Adapters
 * RestaurantArrayAdapter (Populating listview with restaurant matches)  
 * ProfileMatchAdapter (How we will populate match info)  
 * HistoryAdapter (For match history)
-* ChatListAdapter
+* ChatListAdapter (To populate chat activity)
 
 ####Miscellaneous 
 * EatUpApplication (where we can call getRestClient())
