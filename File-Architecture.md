@@ -27,8 +27,8 @@
    * Frequency  
     * Distance to travel  
  * Match History
-  * Paired User
-  * Rating
+   * Paired User
+    * Rating
 
 ####Adapters
 * RestaurantArrayAdapter (Populating listview with restaurant matches)  
