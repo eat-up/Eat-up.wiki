@@ -25,7 +25,7 @@
  * Industry
  * Settings
    * Frequency  
-   * Distance to travel  
+    * Distance to travel  
  * Match History
   * Paired User
   * Rating
