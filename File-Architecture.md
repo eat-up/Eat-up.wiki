@@ -1,3 +1,9 @@
+####Clients
+* Twitter  
+* LinkedIn  
+* Yelp  
+* Google/Location
+
 ####Activities  
 * Login
 * Settings
@@ -13,7 +19,18 @@
 * History  
 
 ####Models  
-* Profile  
+* Profile
+ * Profile picture
+ * Name
+ * Industry
+ * Settings
+  * Frequency
+  * Distance to travel
+ * Match History
+  * Paired User
+  * Rating
 
 ####Adapters
-  
+* RestaurantArrayAdapter (Populating listview with restaurant matches)  
+* ProfileMatchAdapter (How we will populate match info)  
+* HistoryAdapter (For match history)
