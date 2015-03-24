@@ -1,22 +1,21 @@
-####Clients
-* Twitter  
-* LinkedIn  
-* Yelp  
-* Google/Location
+####Clients  
+* LinkedInClient 
+* YelpClient
+* LocationClient
 
 ####Activities  
-* Login
-* Settings
-* Ready To Lunch
-* Not Ready To Lunch
-* Will Lunch
-* Will Not Lunch
-* Match
-* Chat
-* Rate
-* Rate Confirmation
-* Profile
-* History  
+* LoginActivity
+* SettingsActivity
+* LunchTimeActivity     [Ready To Lunch between 11:45 AM and Noon]
+* NotLunchTimeActivity  [It is outside the above time frame]
+* LunchingActivity      [User has decided to EatUp today]
+* NotLunchingActivity   [User has decided not to Eat Up today]
+* MatchActivity
+* ChatActivity
+* RateActivity
+* RateConfirmActivity
+* ProfileActivity
+* HistoryActivity
 
 ####Models  
 * Profile
