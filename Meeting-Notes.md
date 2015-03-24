@@ -15,10 +15,10 @@ Please add if you think something is left out.
 ####On Roles  
 This is how we broke up the roles and focus of each person. Please edit the wiki and update it with any information you find useful to implement this.  
 
-Ariel - LinkedIn APIs
-Daniel - Parse database
-Miki - Google/Location API
-Ratu - Yelp API
+Ariel - LinkedIn APIs  
+Daniel - Parse database  
+Miki - Google/Location API  
+Ratu - Yelp API  
 
 
 
