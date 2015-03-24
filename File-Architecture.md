@@ -11,6 +11,9 @@
 * Rate Confirmation
 * Profile
 * History  
+
 ####Models  
 * Profile  
-####Adapters  
+
+####Adapters
+  
