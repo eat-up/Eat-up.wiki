@@ -29,8 +29,12 @@
  * Match History
    * Paired User
     * Rating
+* Message
+ * User
+ * Body
 
 ####Adapters
 * RestaurantArrayAdapter (Populating listview with restaurant matches)  
 * ProfileMatchAdapter (How we will populate match info)  
 * HistoryAdapter (For match history)
+* ChatListAdapter
