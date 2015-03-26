@@ -1,4 +1,5 @@
 ##Welcome to the Eat Up wiki!
+https://github.com/eat-up/Eat-up.git
 
 We can use this wiki to discuss how we will implement all of our features. 
 
