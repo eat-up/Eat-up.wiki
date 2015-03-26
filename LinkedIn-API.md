@@ -6,8 +6,8 @@ Let's put down all the information we need to easily use the LinkedIn API.
 
 We need to make sure we can extract the following things:  
 * Profile picture 
-* 1st degree connections
-* 2nd degree connections [Field to look at: distance]
+* Name
+* Industry
 
 ### Important Notes  
 Cannot compile list of 2nd degree connections  
