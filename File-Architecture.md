@@ -24,6 +24,8 @@
  * industry
  * settings
  * history
+ * latitude
+ * longitude
 * Message
  * user
  * body
